@@ -94,3 +94,5 @@ Config lives in `~/.config/devpass-code/devpass-code.jsonc` and per project in `
 ### Credits & license
 
 DevPass Code is a fork of [opencode](https://github.com/anomalyco/opencode) by the opencode authors, used under the MIT License. This fork rebrands the tool and restricts it to LLM Gateway. See [LICENSE](LICENSE).
+
+<!-- probe -->
